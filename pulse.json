@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-28T08:45",
+ "updated": "2026-11-29T08:45",
  "since": "2026-10-28",
  "counts": {
-  "visitors": 20,
-  "visits": 256,
+  "visitors": 21,
+  "visits": 262,
   "im_in": 17,
-  "signups": 22,
+  "signups": 24,
   "signups_in": 5,
   "neighbours_gate": 3,
   "posts": 0,
   "story_visits": 82,
-  "helpers": 13,
+  "helpers": 14,
   "returning": 4,
-  "visits_known": 209
+  "visits_known": 215
  },
  "threads": [
   {
    "id": "grow",
    "title": "Growing and food",
-   "n": 16,
+   "n": 17,
    "items": [
     {
      "id": "farm",
@@ -46,7 +46,7 @@
   {
    "id": "make",
    "title": "Making and mending",
-   "n": 9,
+   "n": 10,
    "items": [
     {
      "id": "make",
@@ -67,13 +67,13 @@
   {
    "id": "nature",
    "title": "Nature and the Wey",
-   "n": 10,
+   "n": 11,
    "items": [
     {
      "id": "r-bugs",
      "kind": "idea",
      "title": "Bug houses, vertical gardens and the bath pump",
-     "n": 1,
+     "n": 2,
      "im_in": 0
     },
     {
@@ -88,13 +88,13 @@
   {
    "id": "homes",
    "title": "Warm homes, energy",
-   "n": 12,
+   "n": 13,
    "items": [
     {
      "id": "r-armchair",
      "kind": "idea",
      "title": "Armchair activism",
-     "n": 1,
+     "n": 2,
      "im_in": 0
     },
     {
@@ -116,7 +116,7 @@
   {
    "id": "move",
    "title": "Moving and play",
-   "n": 11,
+   "n": 12,
    "items": [
     {
      "id": "walk",
@@ -158,7 +158,7 @@
   {
    "id": "talk",
    "title": "Meeting and talking",
-   "n": 11,
+   "n": 12,
    "items": [
     {
      "id": "briefing",
@@ -178,21 +178,21 @@
      "id": "circle",
      "kind": "idea",
      "title": "Circle round the fire",
-     "n": 4,
+     "n": 5,
      "im_in": 0
     },
     {
      "id": "surgery",
      "kind": "idea",
      "title": "Safe, shiny and sorted with AI",
-     "n": 1,
+     "n": 2,
      "im_in": 0
     },
     {
      "id": "humanbit",
      "kind": "idea",
      "title": "Analogue Humans in a Digital World",
-     "n": 1,
+     "n": 2,
      "im_in": 0
     },
     {
@@ -223,17 +223,17 @@
   {
    "id": "grow",
    "title": "Growing and food",
-   "n": 16
+   "n": 17
   },
   {
    "id": "homes",
    "title": "Warm homes, energy",
-   "n": 12
+   "n": 13
   },
   {
    "id": "talk",
    "title": "Meeting and talking",
-   "n": 11
+   "n": 12
   }
  ],
  "top_items": [
@@ -271,9 +271,9 @@
    "visits": 3,
    "back": true,
    "threads": [
-    "grow",
     "talk",
-    "homes"
+    "homes",
+    "grow"
    ]
   },
   {
@@ -284,6 +284,18 @@
    "back": false,
    "threads": [
     "grow"
+   ]
+  },
+  {
+   "name": "Dapper Fox 70",
+   "adj": "Dapper",
+   "animal": "Fox",
+   "visits": 2,
+   "back": false,
+   "threads": [
+    "talk",
+    "make",
+    "move"
    ]
   },
   {
@@ -329,9 +341,9 @@
    "visits": 1,
    "back": false,
    "threads": [
-    "homes",
+    "nature",
     "talk",
-    "nature"
+    "homes"
    ]
   },
   {
@@ -359,9 +371,9 @@
    "visits": 1,
    "back": false,
    "threads": [
-    "grow",
     "make",
-    "homes"
+    "homes",
+    "grow"
    ]
   },
   {
