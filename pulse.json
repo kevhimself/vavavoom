@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-01T08:45",
+ "updated": "2026-12-02T08:45",
  "since": "2026-10-28",
  "counts": {
-  "visitors": 21,
-  "visits": 264,
+  "visitors": 22,
+  "visits": 273,
   "im_in": 17,
   "signups": 24,
   "signups_in": 5,
   "neighbours_gate": 3,
   "posts": 0,
   "story_visits": 83,
-  "helpers": 14,
+  "helpers": 15,
   "returning": 4,
-  "visits_known": 217
+  "visits_known": 220
  },
  "threads": [
   {
@@ -46,7 +46,7 @@
   {
    "id": "make",
    "title": "Making and mending",
-   "n": 10,
+   "n": 11,
    "items": [
     {
      "id": "make",
@@ -272,8 +272,8 @@
    "back": true,
    "threads": [
     "talk",
-    "grow",
-    "homes"
+    "homes",
+    "grow"
    ]
   },
   {
@@ -293,9 +293,9 @@
    "visits": 2,
    "back": false,
    "threads": [
-    "homes",
-    "nature",
-    "make"
+    "grow",
+    "talk",
+    "move"
    ]
   },
   {
@@ -341,9 +341,9 @@
    "visits": 1,
    "back": false,
    "threads": [
-    "talk",
     "nature",
-    "grow"
+    "talk",
+    "homes"
    ]
   },
   {
@@ -371,10 +371,18 @@
    "visits": 1,
    "back": false,
    "threads": [
-    "grow",
+    "homes",
     "make",
-    "homes"
+    "grow"
    ]
+  },
+  {
+   "name": "Sunny Badger 19",
+   "adj": "Sunny",
+   "animal": "Badger",
+   "visits": 1,
+   "back": false,
+   "threads": []
   },
   {
    "name": "Sunny Kestrel 73",
