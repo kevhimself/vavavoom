@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T08:45",
+ "updated": "2026-12-03T08:49",
  "since": "2026-10-28",
  "counts": {
-  "visitors": 22,
-  "visits": 273,
+  "visitors": null,
+  "visits": 275,
   "im_in": 17,
   "signups": 24,
   "signups_in": 5,
@@ -271,9 +271,9 @@
    "visits": 3,
    "back": true,
    "threads": [
-    "talk",
     "homes",
-    "grow"
+    "grow",
+    "talk"
    ]
   },
   {
@@ -293,9 +293,9 @@
    "visits": 2,
    "back": false,
    "threads": [
-    "grow",
-    "talk",
-    "move"
+    "nature",
+    "make",
+    "talk"
    ]
   },
   {
@@ -341,9 +341,9 @@
    "visits": 1,
    "back": false,
    "threads": [
-    "nature",
-    "talk",
-    "homes"
+    "homes",
+    "grow",
+    "nature"
    ]
   },
   {
@@ -372,8 +372,8 @@
    "back": false,
    "threads": [
     "homes",
-    "make",
-    "grow"
+    "grow",
+    "make"
    ]
   },
   {
